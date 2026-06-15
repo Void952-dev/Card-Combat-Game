@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8751c63347bd5cd4ebf9d8e971ec7e6e, type: 3}
+  m_Name: LHealCard
+  m_EditorClassIdentifier: 
+  cardTitle: Large Health
+  description: Restores 4 Health
+  cost: 2
+  damage: 4
+  damageType: 0
+  cardImage: {fileID: 21300000, guid: 78a25d7b5a972814a86815baf0ea9988, type: 3}
+  frameImage: {fileID: 21300000, guid: b50f5ba3e842d54498b74d9b50c26be4, type: 3}
+  numberInDeck: 3
+  isDefenceCard: 1
+  isMirrorCard: 0
+  isMulti: 0
